@@ -15,7 +15,7 @@ backend/bin/node.exe
 !.env.example
 !**/.env.example
 backend/.env
-ain-nawazish-pwa/.env
+demo-pwa/.env
 ADMIN_PIN.txt
 **/ADMIN_PIN.txt
 

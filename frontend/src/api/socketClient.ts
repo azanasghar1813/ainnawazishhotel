@@ -16,10 +16,14 @@ export const initSocket = async () => {
     
     // We connect to the Hub if we are a terminal, or if we are the hub, we connect to ourselves.
     let hubUrl = '';
-    
-    // If the frontend is hosted on the same origin (e.g. localhost:5055)
-    // we can use window.location as base.
-    if (mode === 'TERMINAL' && sync.hub_ip) {
+    const envApiUrl = import.meta.env.VITE_API_URL;
+    if (envApiUrl && !envApiUrl.includes('localhost') && !envApiUrl.includes('127.0.0.1')) {
+      try {
+        hubUrl = new URL(envApiUrl).origin;
+      } catch {
+        hubUrl = envApiUrl.replace(/\/api\/v1\/?$/, '');
+      }
+    } else if (mode === 'TERMINAL' && sync.hub_ip) {
       hubUrl = `http://${sync.hub_ip}:${sync.hub_port || 5000}`;
     } else {
       // For single PC or HUB itself
@@ -28,7 +32,7 @@ export const initSocket = async () => {
     
     socket = io(hubUrl, {
       auth: {
-        token: 'AIN_NAWAZISH_HOTEL_POS_SECRET_V1'
+        token: 'SAFFRON_EMBER_DEMO_POS_V1'
       },
       reconnectionDelay: 1000,
       reconnectionDelayMax: 5000,

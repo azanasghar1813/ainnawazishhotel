@@ -1,6 +1,6 @@
-# Ain-Nawazish Hotel — Live Sales PWA (Vercel Deployment)
+# Saffron & Ember — Live Sales PWA (Vercel Deployment)
 
-Yeh standalone PWA (Progressive Web App) hai jo Ain-Nawazish Hotel ki daily sales aur orders live mobile par show karta hai.
+Yeh standalone PWA (Progressive Web App) hai jo Saffron & Ember ki daily sales aur orders live mobile par show karta hai.
 
 ---
 
@@ -29,7 +29,7 @@ CREATE POLICY "Allow service role upsert on daily_sales" ON daily_sales FOR ALL 
 ## Step 2: Vercel Par Deploy Karein
 
 ```bash
-cd ain-nawazish-pwa
+cd demo-pwa
 vercel
 ```
 

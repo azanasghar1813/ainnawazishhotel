@@ -111,10 +111,10 @@ class ReceiptGeneratorService {
       },
 
       business: {
-        name: businessProfile.business_name || 'Ain-Nawazish Hotel',
+        name: businessProfile.business_name || 'Saffron & Ember',
         branch: businessProfile.branch_name || '',
-        address: businessProfile.address || '',
-        phone: businessProfile.phone || '',
+        address: businessProfile.address || '123 Demo Boulevard, Gulberg III, Lahore',
+        phone: businessProfile.phone || '0300-0000000',
         email: businessProfile.email || '',
         tax_id: businessProfile.tax_id || '',
         logo_url: businessProfile.logo_url || null,

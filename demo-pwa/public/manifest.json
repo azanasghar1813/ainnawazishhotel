@@ -1,7 +1,7 @@
 {
-  "name": "Ain-Nawazish Hotel Sales",
-  "short_name": "ANH Sales",
-  "description": "Ain-Nawazish Hotel Real-time Daily Sales Monitor",
+  "name": "Saffron & Ember Sales",
+  "short_name": "S&E Sales",
+  "description": "Saffron & Ember Real-time Daily Sales Monitor",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0b0f19",

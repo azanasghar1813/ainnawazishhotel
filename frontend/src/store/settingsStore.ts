@@ -21,10 +21,10 @@ interface SettingsState {
 export const useSettingsStore = create<SettingsState>()(
   persist(
     (set) => ({
-      restaurantName: "Ain-Nawazish Hotel",
-      phoneNumber: "",
-      address: "",
-      trn: "",
+      restaurantName: "Saffron & Ember",
+      phoneNumber: "0300-0000000",
+      address: "123 Demo Boulevard, Gulberg III, Lahore",
+      trn: "000-000-000",
       
       taxRate: 0,
       serviceChargeRate: 5,
@@ -54,14 +54,14 @@ export const useSettingsStore = create<SettingsState>()(
     }),
     {
       name: 'settings-storage',
-      version: 5,
+      version: 6,
       migrate: (persistedState: any, version: number) => {
         const next = { ...persistedState, taxRate: 0, currencySymbol: "Rs" }
-        if (!version || version < 5) {
-          next.restaurantName = "Ain-Nawazish Hotel"
-          next.address = ""
-          next.phoneNumber = ""
-          next.trn = ""
+        if (!version || version < 6) {
+          next.restaurantName = "Saffron & Ember"
+          next.address = "123 Demo Boulevard, Gulberg III, Lahore"
+          next.phoneNumber = "0300-0000000"
+          next.trn = "000-000-000"
           next.currencySymbol = "Rs"
         }
         return next

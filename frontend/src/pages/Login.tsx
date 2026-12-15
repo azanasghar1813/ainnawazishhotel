@@ -82,8 +82,11 @@ export default function Login() {
           <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary to-orange-400" />
           
           <div className="text-center mb-10">
-            <h1 className="text-4xl font-black tracking-tight mb-2">Ain-Nawazish Hotel</h1>
+            <h1 className="text-4xl font-black tracking-tight mb-2">Saffron &amp; Ember</h1>
             <p className="text-muted-foreground font-medium">Terminal Authentication</p>
+            <span className="inline-block mt-2 px-3 py-1 rounded-full bg-orange-500/10 border border-orange-500/20 text-orange-500 text-xs font-bold">
+              Demo Admin PIN: 1234
+            </span>
           </div>
 
           <form onSubmit={handleLogin} className="space-y-6">

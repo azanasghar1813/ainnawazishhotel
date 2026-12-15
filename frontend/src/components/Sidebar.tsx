@@ -62,7 +62,7 @@ export default function Sidebar() {
         <div className="h-16 flex items-center justify-between border-b border-border/50 px-4">
           {isSidebarOpen && (
             <h1 className="text-xl font-bold text-primary truncate">
-              Ain-Nawazish Hotel
+              Saffron &amp; Ember
             </h1>
           )}
           <button 

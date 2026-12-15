@@ -1,8 +1,8 @@
 {
   "name": "restaurant-pos",
-  "productName": "Ain-Nawazish Hotel POS",
+  "productName": "Saffron & Ember POS",
   "version": "4.0.3",
-  "author": "Ain-Nawazish Hotel",
+  "author": "Saffron & Ember",
   "description": "Offline Windows Desktop Restaurant POS",
   "main": "main.js",
   "type": "module",
@@ -45,8 +45,8 @@
     "electron-builder": "^25.1.8"
   },
   "build": {
-    "appId": "com.ainnawazishhotel.pos",
-    "productName": "Ain-Nawazish Hotel POS",
+    "appId": "com.saffronember.pos",
+    "productName": "Saffron & Ember POS",
     "asarUnpack": [
       "backend/**/*",
       "backend/.env",
@@ -100,7 +100,7 @@
       "useZip": true,
       "createDesktopShortcut": "always",
       "createStartMenuShortcut": true,
-      "shortcutName": "Ain-Nawazish Hotel POS",
+      "shortcutName": "Saffron & Ember POS",
       "include": "build/installer.nsh",
       "warningsAsErrors": false
     },

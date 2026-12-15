@@ -1,4 +1,4 @@
-const CACHE_NAME = 'anh-sales-cache-v1';
+const CACHE_NAME = 'se-sales-cache-v1';
 const STATIC_ASSETS = [
   '/',
   '/index.html',

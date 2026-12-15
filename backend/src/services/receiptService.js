@@ -28,9 +28,9 @@ class ReceiptService {
 
     // ── Business Information ──────────────────────────────────────────────────
     const business = {
-      name: businessProfile.business_name || 'Ain-Nawazish Hotel',
-      address: businessProfile.address || '',
-      phone: businessProfile.phone || '',
+      name: businessProfile.business_name || 'Saffron & Ember',
+      address: businessProfile.address || '123 Demo Boulevard, Gulberg III, Lahore',
+      phone: businessProfile.phone || '0300-0000000',
       email: businessProfile.email || '',
       tax_id: businessProfile.tax_id || '',
       logo_url: businessProfile.logo_url || null,

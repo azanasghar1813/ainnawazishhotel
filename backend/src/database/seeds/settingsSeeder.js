@@ -12,11 +12,11 @@ export const runSettingsSeeder = (db) => {
   
   const defaultSettings = [
     // General
-    { key: 'business_name', val: 'Ain-Nawazish Hotel', cat: 'GENERAL', desc: 'The official name of the business' },
-    { key: 'business_address', val: '', cat: 'GENERAL', desc: 'Main physical address' },
-    { key: 'phone_number', val: '', cat: 'GENERAL', desc: 'Main contact number' },
-    { key: 'whatsapp_number', val: '', cat: 'GENERAL', desc: 'WhatsApp support number' },
-    { key: 'email_address', val: '', cat: 'GENERAL', desc: 'Support email address' },
+    { key: 'business_name', val: 'Saffron & Ember', cat: 'GENERAL', desc: 'The official name of the business' },
+    { key: 'business_address', val: '123 Demo Boulevard, Gulberg III, Lahore', cat: 'GENERAL', desc: 'Main physical address' },
+    { key: 'phone_number', val: '0300-0000000', cat: 'GENERAL', desc: 'Main contact number' },
+    { key: 'whatsapp_number', val: '0300-0000000', cat: 'GENERAL', desc: 'WhatsApp support number' },
+    { key: 'email_address', val: 'demo@saffronember.example', cat: 'GENERAL', desc: 'Support email address' },
     { key: 'timezone', val: 'Asia/Karachi', cat: 'GENERAL', desc: 'Business timezone' },
     
     // Financial
@@ -39,7 +39,7 @@ export const runSettingsSeeder = (db) => {
   }
 
   const forceSettings = [
-    ['business_name', 'Ain-Nawazish Hotel'],
+    ['business_name', 'Saffron & Ember'],
     ['timezone', 'Asia/Karachi'],
     ['currency_code', 'PKR'],
     ['currency_symbol', 'Rs'],

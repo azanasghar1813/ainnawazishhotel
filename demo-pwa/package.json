@@ -1,7 +1,7 @@
 {
-  "name": "ain-nawazish-hotel-pwa",
+  "name": "saffron-ember-demo-pwa",
   "version": "1.0.0",
-  "description": "Ain-Nawazish Hotel Real-time Daily Sales PWA",
+  "description": "Saffron & Ember Real-time Daily Sales Demo PWA",
   "private": true,
   "type": "module",
   "dependencies": {
